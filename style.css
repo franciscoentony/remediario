@@ -1,0 +1,263 @@
+.texto-descricao h1, 
+.texto-descricao p {
+  margin: 0;
+}
+
+:root {
+    --verde-escuro: #174F2D;
+    --verde: #388653;
+    --verde-claro: #DDF0E1;
+    --fundo: #F0F7F0;
+    --branco: #FFFFFF;
+    --texto: #354746;
+    --azul: #315D83;
+    --borda: #D5E5D8;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--fundo);
+    color: var(--texto);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+.landing-navbar {
+    width: 100%;
+    height: 82px;
+    padding: 0 4%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background-color: var(--verde-claro);
+    border-bottom: 1px solid var(--borda);
+}
+
+.brand-logo {
+    width: 190px;
+    height: auto;
+}
+
+.secundario {
+    padding: 10px 22px;
+    border: 1px solid var(--verde);
+    border-radius: 10px;
+
+    color: var(--verde-escuro);
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.secundario:hover {
+    background-color: var(--verde-claro);
+}
+
+.principal {
+    display: inline-block;
+    padding: 15px 35px;
+
+    background-color: var(--verde);
+    color: var(--branco);
+
+    border-radius: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+
+    transition: 0.3s;
+}
+
+.pagina-descricao {
+    padding: 40px 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.texto-descricao {
+    margin-left: 40px;
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.tela-principal {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+}
+
+.Remediario-nome {
+    font-size: 58px;
+    color: var(--verde-escuro);
+    margin-bottom: 20px;
+}
+
+
+.descrição-site{
+    font-size: 20px;
+}
+
+.app-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.nav-item.active {
+    border-color: #1e293b;
+    font-weight: 600;
+}
+
+.main-content {
+    padding: 25px 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.Summary-grid {
+    margin-left: 10%;
+    display: grid;
+    grid-template-columns: 400px 400px 400px;
+    gap: 100px;
+}
+
+.Summary-card {
+    background-color: #9BC54B;
+    border-radius: 50%;
+    width: 150px;
+    height: 150px;
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.Summary-card img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+.Summary-card:hover{
+    border-style: solid;
+    border-width: 2px;
+    border-color: #1e7faf;
+}
+
+.card-ajustes{
+    justify-items: center;
+    flex-direction: row;
+}
+
+.card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.link-decoration {
+    flex: 1;
+    text-decoration: none;
+    color: var(--texto);
+}
+
+.card-ajustes {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    min-height: 190px;
+    padding: 25px;
+
+    background-color: var(--branco);
+    border: 1px solid #E5ECE6;
+    border-radius: 25px;
+
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.08);
+
+    transition: 0.3s;
+}
+
+.card-ajustes:hover {
+    transform: translateY(-5px);
+}
+
+.Summary-card {
+    width: 95px;
+    height: 95px;
+
+    background-color: var(--verde-claro);
+    border-radius: 50%;
+}
+
+.sessão-de-medicamentos {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.medicamento-hoje {
+    width: 45%;
+    max-width: 680px;
+}
+
+.medicamento-hoje h2 {
+    color: var(--verde-escuro);
+    font-size: 25px;
+    margin-bottom: 18px;
+}
+
+.lista-medicamentos {
+    list-style: none;
+    background-color: var(--branco);
+
+    border: 1px solid var(--borda);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.item-med {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 20px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.item-med:last-child {
+    border-bottom: none;
+}
+
+.check-circle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid #1e7faf;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+.detalhes-med {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-right: auto;
+}
+
+.dosagem-med {
+    font-weight: 700;
+}

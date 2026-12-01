@@ -1,47 +1,109 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Remediario</title>
+    <title>Inicio</title>
+    <link rel="stylesheet" href="style.css"/>
 </head>
-
 <body>
-    <div id="container">
-        <header class="header-container">
-            <nav class="nav-bar">
-                <a href="/">
-                    Logo
-                </a>
-                <ul class="nav-list">
-                    <li>
-                        <a href="">Sessão 1</a>
-                    </li>
-                    <li>
-                        <a href="">Sessão 2</a>
-                    </li>
-                    <li>
-                        <a href="">Sessão 3</a>
-                    </li>
-                    <li>
-                        <a href="">Sessão 4</a>
-                    </li>
-                </ul>
-                <a href="">Quero Conhecer</a>
-            </nav>
-        </header>
 
-        <main>
-            <section>
-                Conteúdo principal
-            </section>
-        </main>
+    <header class="landing-navbar">
+    <img src="images/marca-horizontal_cor.svg" alt="imagem de um comprimido e ao lado escrito Remediario" class="brand-logo">
+    <a href="#cadastro" class="secundario">Entrar</a>
+    </header>
 
-        <footer>
-            <p>I &#60;3 <strong>Remediario</strong></p>
-        </footer>
-    </div>
+    <section class="pagina-descricao">
+        <div class="tela-principal">
+            <div class="texto-descricao">
+                <h2>Seu aliado na rotina</h2>
+                
+                <h1 class="Remediario-nome">Remediario</h1>
+                
+                <h2>Organize seus medicamentos, receba lembretes nos horarios certos e cuide da sua saúde com mais tranquilidade</h2>
+
+                <a href="#cadastro" class="principal">Comece agora </a>
+            
+            </div>
+
+                <div class="medicamento-hoje">
+                    <h2 style="text-decoration: underline;">medicamento de hoje</h2>
+
+                    <ul class="lista-medicamentos">
+
+                        <li class="item-med">
+                            <input type="checkbox" class="check-circle" aria-label="Marcar medicamento"></button>
+                            <div class="detalhes-med">
+                                <strong>Medicamento 1</strong>
+                                <span>8:00 - 1 comprimido</span>
+                            </div>
+                            <span class="dosagem-med">200 mg</span>
+                        </li>
+
+                        <li class="item-med">
+                            <input type="checkbox" class="check-circle" aria-label="Marcar medicamento"></button>
+                            <div class="detalhes-med">
+                                <strong>Medicamento 2</strong>
+                                <span>14:20 - 2 comprimido</span>
+                            </div>
+                            <span class="dosagem-med">50 mg</span>
+                        </li>
+
+                         <li class="item-med">
+                            <input type="checkbox" class="check-circle" aria-label="Marcar medicamento"></button>
+                            <div class="detalhes-med">
+                                <strong>Medicamento 3</strong>
+                                <span>18:00 - 1 comprimido</span>
+                            </div>
+                            <span class="dosagem-med">10 mg</span>
+                        </li>
+                    </ul>
+                </div>    
+            </div>
+        <div class="app-layout">
+            <main class="main-content">
+                
+                <section class="Summary-grid">
+                    
+                    <a href="#cadastro" class="link-decoration">
+                        <div class="card-ajustes" >
+                        <article class="Summary-card">
+                          <img src="images/calendar_3239948.png" alt="Icone de calendario">   
+                        </article>
+                        
+                        <p>Cadastre seus medicamentos</p>
+                        </div>
+
+                    </a>
+                    
+                    <a href="#Lembretes" class="link-decoration">
+                        <div class="card-ajustes">
+                        <article class="Summary-card">
+                            <img src="images/notification-bell_5817858.png" alt="Icone de um sino">   
+                        </article>
+                        
+                        <p>Receba lembretes</p>
+                        </div>
+                    </a>
+                    
+                    
+                    <a href="#calendario" class="link-decoration"> 
+                    <div class="card-ajustes">
+
+                        <article class="Summary-card">
+                        <img src="images/hearth_6393642.png" alt="Icone de coracao">       
+                        </article>
+                        
+                        <p>Organiza a sua rotina</p>
+                        </div>
+                        </a>
+                </section>
+                
+                <section id="Lembretes" class="sessão-de-medicamentos">
+
+                </section>
+            </main>    
+        </div>
+    </section>
 </body>
-
 </html>
